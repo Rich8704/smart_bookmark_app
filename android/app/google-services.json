@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "265801927467",
+    "project_id": "smartbookmark-8ab47",
+    "storage_bucket": "smartbookmark-8ab47.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265801927467:android:523c324546f011ebac136e",
+        "android_client_info": {
+          "package_name": "com.example.smart_bookmark"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "265801927467-1btmk14r6r2n6anla6s35rbtpvlk80ug.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_bookmark",
+            "certificate_hash": "b97dc5e95460da802145db0a36ab010448265bd9"
+          }
+        },
+        {
+          "client_id": "265801927467-4ose8kjtdm5j1opar70ogqgnv3ae6gcv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5fQfJ-RbMdqSX0djpInzd9B3BgLjbLto"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "265801927467-4ose8kjtdm5j1opar70ogqgnv3ae6gcv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
